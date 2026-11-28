@@ -2,6 +2,8 @@
 import platform
 global s 
 from math import*
+def sumOfArr(s):
+    pass
 def tr(a):
     return trunc(a)
 def frac(a):
