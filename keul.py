@@ -2,6 +2,14 @@
 import platform
 global s 
 from math import*
+def avrgOfArr(n):
+    a = []
+    for i in range(n):
+        a.append(int(input()))
+    s=0
+    for i in range(n):
+        s=s+a[i]
+    return s/n
 def maxInArr(n):
     a = []
     for i in range(n):
