@@ -6,4 +6,5 @@ In pre-releases there are only names of the functions in .py file, which will be
 *1) a.0.0 - majority updates - once in 6 month ;*<br>
 *2) 2.b.0 - float releases - might once in some days or weeks;*<br>
 *3). 2.0.c - small releases - as needed.*<br>
-With KEUL v2.5 release, "xlib" library was finally removed from the source code.
+With KEUL v2.5 release, "xlib" library was finally removed from the source code.<br>
+**The last actual version is v2.5.4**
