@@ -2,6 +2,24 @@
 import platform
 global s 
 from math import*
+def maxInArr(n):
+    a = []
+    for i in range(n):
+        a.append(int(input()))
+    m=0
+    for i in range(n):
+        if a[i]>m:
+            m=a[i]
+    return m
+def minInArr(n):
+    a = []
+    for i in range(n):
+        a.append(int(input()))
+    m=0
+    for i in range(n):
+        if a[i]<m:
+            m=a[i]
+    return m
 def sumOfArr(n):
     a = []
     for i in range(n):
