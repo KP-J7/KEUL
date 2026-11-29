@@ -2,8 +2,12 @@
 import platform
 global s 
 from math import*
-def sumOfTdArr():
-    pass
+def onefill(n,s):
+    s='1'*n+s
+    return s
+def cfill(c,n,s):
+    s=c*n+s
+    return s
 def avrgOfArr(n):
     a = []
     for i in range(n):
