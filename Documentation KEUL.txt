@@ -1,5 +1,6 @@
                    KEUL Python library  v2.6(Release date:28/11/2026)
 Functions:
+onefill(n,s) - pads the string 's' on the left with 'n' ones
 avrgInArr(n) - returns the average of the array elements(n-number of elements in array)
 maxInArr(n) - returns the maximum element of the array(n-number of elements in array)
 minInArr(n) - returns the minimum element of the array(n-number of elements in array)
