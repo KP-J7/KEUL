@@ -1,7 +1,13 @@
-'''KEUL Version 2.6(Release date: 28/11/2026)'''
+'''KEUL Version 2.6.1(Release date: 29/11/2026)'''
 import platform
 global s 
 from math import*
+def onefill(n,s):
+    s='1'*n+s
+    return s
+def cfill(c,n,s):
+    s=c*n+s
+    return s
 def avrgOfArr(n):
     a = []
     for i in range(n):
