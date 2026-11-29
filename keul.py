@@ -4,8 +4,6 @@ global s
 from math import*
 def sumOfTdArr():
     pass
-def prodOfTdArr():
-    pass
 def avrgOfArr(n):
     a = []
     for i in range(n):
