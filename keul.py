@@ -1,7 +1,12 @@
-'''KEUL Version 2.6.1(Release date: 29/11/2026)'''
+'''KEUL Version 2.6.2(Release date: 8/11/2026)'''
 import platform
 global s 
 from math import*
+def out(n):
+    print(n)
+def outln(n):
+    print(n)
+    print()
 def onefill(n,s):
     s='1'*n+s
     return s

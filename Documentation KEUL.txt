@@ -1,5 +1,7 @@
-                   KEUL Python library  v2.6(Release date:28/11/2026)
+                   KEUL Python library  v2.6.2(Release date: 8/12/2026)
 Functions:
+out(n)- prints 'n' and goes to the next line
+outln(n)-prints 'n' and empty line
 cfill(c,n,s) - pads the string 's' on the left with 'n' 'c' symbols('c' must be char!)
 onefill(n,s) - pads the string 's' on the left with 'n' ones
 avrgInArr(n) - returns the average of the array elements(n-number of elements in array)
