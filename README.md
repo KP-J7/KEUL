@@ -1,6 +1,6 @@
 KEUL is a Python library with useful functions for simple study development.<br>
-Documentation is provided tщ each release of the library.
-You can see it in the "Documentation KEUL.txt"
+Documentation is provided for each release of the library.<br>
+You can see it in the "Documentation KEUL.txt"<br>
 No documentation is provided for pre‑releases.<br>
 In pre-releases there are only names of the functions in .py file, which will be published in the next release.<br>
 **KEUL has this releases schedule:**<br>
