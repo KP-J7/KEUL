@@ -1,5 +1,6 @@
                    KEUL Python library  v2.7(Release date: 14/12/2026)
 Functions:
+check(a,b) - returns True if a=b, else returns False 
 prloop(t,n) - prints text 't' 'n' times
 out(n)- prints 'n' and goes to the next line
 outln(n)-prints 'n' and empty line
