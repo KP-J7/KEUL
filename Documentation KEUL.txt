@@ -1,4 +1,4 @@
-                   KEUL Python library  v2.6.2(Release date: 8/12/2026)
+                   KEUL Python library  v2.6.2(Release date:28/11/2026)
 Functions:
 out(n)- prints 'n' and goes to the next line
 outln(n)-prints 'n' and empty line
@@ -72,7 +72,18 @@ ctg(x) - returns cotangenсe of x degree(in radians)
 sin2a(x) - returns the sine of double 'x' degree(in radians)
 nok(a,b) - returns 'НОК' of 'a' and 'b'
 nod(a,b) - returns 'НОД'of  'a' and 'b'
-bitesinbits(n); bitsinbites(n); kbinbites(n); def bitesinkb(n); mbinkb(n); kbinmb(n); gbinmb(n); mbingb(n); tbingb(n);pbingb(n);gbinpb(n); bitsinkb(n) - converts 'n' to the differnt units of information measurement
+bitesinbits(n)- converts'n' bytes into bits
+bitsinbites(n)- converts 'n' bits into bytes 
+kbinbites(n) - converts 'n' KB into bytes
+bitesinkb(n) - converts 'n' bytes into KB
+mbinkb(n) - converts 'n' MB into KB
+kbinmb(n) - converts 'n' KB into MB
+gbinmb(n) - converts 'n' GB into MB
+mbingb(n) - converts 'n' MB into GB
+tbingb(n) - converts 'n' TB into GB
+pbingb(n) - converts 'n' PB into GB
+gbinpb(n) - converts 'n' GB into PB
+bitsinkb(n) - converts 'n' bits into KB
 imp(a,b) - implication (logic operation)
 equ(a,b) - equivalent (logic operation)
 cl() - creates an empty list
@@ -85,5 +96,5 @@ i(n) - returns the integer number 'n'
 squaresurfsphere(r) - returns the square of surface of sphere with radius 'r'
 squaresurfcube(a) - returns the square of surface of cubee with side 'a'
 spherevol(r) - returns the volume of the sphere with radius 'r'
-ramcpu() - returns the info about CPU and RAM usage
-winver() - print the info about your operating system
+osversion() - returns information about OS, installed on your PC
+winver() - print the info about OS, installed on your PC
