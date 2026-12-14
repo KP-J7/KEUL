@@ -4,6 +4,11 @@ import sys
 import winreg
 global s 
 from math import*
+def check(a,b):
+    if a==b:
+        return True
+    else:
+        return False
 def prloop(t,n):
     for i in range (n):
         print(t)
@@ -18,6 +23,7 @@ def onefill(n,s):
 def cfill(c,n,s):
     s=c*n+s
     return s
+
 def avrgOfArr(n):
     a = []
     for i in range(n):
