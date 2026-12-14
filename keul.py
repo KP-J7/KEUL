@@ -1,7 +1,12 @@
-'''KEUL Version 2.6.2(Release date: 8/11/2026)'''
+'''KEUL Version 2.7(Release date: 14/12/2026)'''
 import platform
+import sys
+import winreg
 global s 
 from math import*
+def prloop(t,n):
+    for i in range (n):
+        print(t)
 def out(n):
     print(n)
 def outln(n):
@@ -263,16 +268,36 @@ def osversion():
         return version
     except Exception as e:
         return {'error': str(e)}
-def winver():   
+def winver(): 
     version_info = osversion()    
     if 'error' in version_info:
-        print(f"Error while getting OS informat: {version_info['ошибка']}")
+            print(f"Error while getting OS informat: {version_info['ошибка']}")
     else:
-        print("OS info:")
+        print("Operating System info:")
         print(f"System: {version_info['system']}") 
         print(f"Release: {version_info['release']}") 
-        print(f"Version: {version_info['version']}")
-        print(f"Platform: {version_info['platform']}")              
+        def get_windows_info():
+            key_path = r"SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+            try:
+                with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE, key_path) as key:
+                    display_version, _ = winreg.QueryValueEx(key, "DisplayVersion")  
+                    current_build, _ = winreg.QueryValueEx(key, "CurrentBuild")     
+                    return display_version, current_build
+            except FileNotFoundError:
+                return None, None
+        display, build = get_windows_info()
+        win_ver = sys.getwindowsversion()
+        base_build = win_ver.build
+        ubr = None
+        key_path = r"SOFTWARE\Microsoft\Windows NT\CurrentVersion"
+        try:
+            with winreg.OpenKey(winreg.HKEY_LOCAL_MACHINE, key_path) as key:
+                ubr, _ = winreg.QueryValueEx(key, "UBR")
+        except FileNotFoundError:
+            ubr = 0  
+        full_build = f"{base_build}.{ubr}"         
+        print(f"Update: {display}")
+        print(f"Build: {full_build}")
         print(f"Architecture: {version_info['arch']}")      
         print(f"Machine: {version_info['machine']}")
         print(f"Node: {version_info['node']}")

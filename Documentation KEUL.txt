@@ -1,5 +1,6 @@
-                   KEUL Python library  v2.6.2(Release date: 8/12/2026)
+                   KEUL Python library  v2.7(Release date: 14/12/2026)
 Functions:
+prloop(t,n) - prints text 't' 'n' times
 out(n)- prints 'n' and goes to the next line
 outln(n)-prints 'n' and empty line
 cfill(c,n,s) - pads the string 's' on the left with 'n' 'c' symbols('c' must be char!)
